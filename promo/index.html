@@ -1,0 +1,6 @@
+<!DOCTYPE html><meta charset="utf-8"><style>body{margin:0;background:#000}canvas{display:block;width:1920px;height:1080px}</style><canvas width="1920" height="1080"></canvas>
+<script type="module">
+import {init,draw,need,DUR} from './promo.js';await init();window.DUR=DUR;
+const load=(k,i)=>new Promise(r=>{const m=new Image();m.onload=()=>r(m);m.onerror=()=>r(null);m.src=`../cap/${k}/${String(i).padStart(4,'0')}.jpg`;});const keep=new Map();
+window.frame=async t=>{const im={};for(const [k,i] of need(t)){const id=k+i;let m=keep.get(id);if(!m){m=await load(k,Math.min(i,74));if(keep.size>30)keep.delete(keep.keys().next().value);keep.set(id,m);}if(m){if(im[k])im[k+'_last']=im[k];im[k]=m;}}draw(t,im);};window.ready=1;
+</script>

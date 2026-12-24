@@ -1,0 +1,7 @@
+node_modules/
+cap/
+frames/
+shots/
+promo/mix.*
+promo/audio.bundle.js
+.DS_Store

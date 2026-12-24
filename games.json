@@ -1,0 +1,12 @@
+[
+{"dir":"01-southerly-buster","title":"Southerly Buster","genre":"Racing","place":"Sydney to Hobart","state":"NSW to TAS","event":"The Boxing Day yacht race","font":"dela-gothic-one","desc":"Race a yacht from Sydney Harbour through a Bass Strait storm to Hobart."},
+{"dir":"02-penguin-parade","title":"Home by Dark","genre":"Puzzle","place":"Phillip Island","state":"VIC","event":"The nightly penguin parade","font":"titan-one","desc":"Swipe once and every little penguin moves. Get them all home."},
+{"dir":"03-swoop-season","title":"Swoop Season","genre":"Action","place":"Canberra","state":"ACT","event":"Spring flowers and magpie season","font":"bowlby-one","desc":"Dodge and parry swooping magpies among the tulips."},
+{"dir":"04-mob-rules-1932","title":"Mob Rules 1932","genre":"Roguelike","place":"Campion","state":"WA","event":"The Great Emu War","font":"alfa-slab-one","desc":"It is 1932 and you are the emu."},
+{"dir":"05-opal-deep","title":"Opal Deep","genre":"Action RPG","place":"Coober Pedy","state":"SA","event":"The opal rush","font":"unbounded","fw":800,"desc":"Dig, fight and loot under the opal capital."},
+{"dir":"06-bin-chicken-run","title":"Bin Chicken Run","genre":"Runner","place":"Sydney","state":"NSW","event":"New Year's Eve","font":"bungee","desc":"One ibis, one stolen chip, the whole harbour."},
+{"dir":"07-daintree-defenders","title":"Daintree Defenders","genre":"MOBA","place":"Daintree Rainforest","state":"QLD","event":"Wet season","font":"righteous","desc":"Three on three lane battles, natives against ferals."},
+{"dir":"08-bogong","title":"Bogong","genre":"Side-scroller","place":"The Australian Alps","state":"NSW and VIC","event":"The spring moth migration","font":"syne","fw":800,"desc":"Fly 1,000 kilometres by starlight."},
+{"dir":"09-spawn-moon","title":"Spawn Moon","genre":"Underwater exploration","place":"Great Barrier Reef","state":"QLD","event":"Coral spawning","font":"fraunces","fw":700,"desc":"Dive the reef and be there on the night it snows upward."},
+{"dir":"10-top-end-knockout","title":"Top End Knockout","genre":"Brawler","place":"Darwin","state":"NT","event":"The Beer Can Regatta","font":"chango","desc":"A boxing kangaroo cleans up Mindil Beach."}
+]

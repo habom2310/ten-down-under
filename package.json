@@ -1,0 +1,29 @@
+{
+  "name": "ten-down-under",
+  "version": "1.0.0",
+  "private": true,
+  "type": "commonjs",
+  "description": "Ten browser games set in real Australian places and events",
+  "scripts": {
+    "build": "node build.mjs && node hub.mjs"
+  },
+  "dependencies": {
+    "@fontsource/alfa-slab-one": "^5.3.1",
+    "@fontsource/bowlby-one": "^5.3.1",
+    "@fontsource/bungee": "^5.3.1",
+    "@fontsource/chango": "^5.3.1",
+    "@fontsource/dela-gothic-one": "^5.3.1",
+    "@fontsource/fraunces": "^5.3.2",
+    "@fontsource/righteous": "^5.3.1",
+    "@fontsource/rubik": "^5.3.1",
+    "@fontsource/syne": "^5.3.1",
+    "@fontsource/titan-one": "^5.3.1",
+    "@fontsource/unbounded": "^5.3.1",
+    "three": "^0.188.0"
+  },
+  "devDependencies": {
+    "esbuild": "^0.28.2",
+    "puppeteer-core": "^26.3.0",
+    "@sparticuz/chromium": "^158.0.1"
+  }
+}

@@ -1,0 +1,2 @@
+import chromium from '@sparticuz/chromium'; import puppeteer from 'puppeteer-core';
+export async function launch(w=1280,h=720,extra={}){ return puppeteer.launch({executablePath:await chromium.executablePath(),headless:'shell',args:['--no-sandbox','--use-gl=angle','--use-angle=swiftshader','--enable-unsafe-swiftshader','--ignore-gpu-blocklist','--hide-scrollbars','--allow-file-access-from-files','--autoplay-policy=no-user-gesture-required','--disable-dev-shm-usage'],defaultViewport:{width:w,height:h,...extra},protocolTimeout:600000})}
