@@ -47,7 +47,7 @@ function grain(t){x.globalAlpha=.05;x.fillStyle='#fff';for(const d of dust){cons
 const HOME={x:0,y:.2,z:27};
 // which picture files a time needs
 export function need(t){const o=[];if(t>=INTRO&&t<INTRO+SEG*10){const k=(t-INTRO)/SEG|0,u=t-INTRO-k*SEG;const g=G[k];const cut=u<4?['a',u-HOP]:u<6?['b',u-4]:['c',u-6];if(u>=HOP-.25)o.push([g.id+cut[0],Math.max(0,Math.round(cut[1]*30))]);if(u<.35&&k>0)o.push([G[k-1].id+'c',Math.min(74,Math.round((2+u)*30))]);if(u>7.99)o.push();}else if(t>=INTRO+SEG*10){const u=t-INTRO-SEG*10;if(u<.35)o.push(['10c',Math.min(74,Math.round((2+u)*30))]);G.forEach(g=>o.push([g.id+PICK[g.id][0],PICK[g.id][1]+Math.round(cl(u-1,0,1)*0)]));}return o;}
-export const PICK={'01':['c',20],'02':['b',40],'03':['b',38],'04':['c',50],'05':['c',50],'06':['c',50],'07':['c',12],'08':['a',55],'09':['c',30],'10':['c',30]};
+export const PICK={'01':['c',20],'02':['b',40],'03':['b',38],'04':['c',50],'05':['c',50],'06':['c',50],'07':['b',50],'08':['a',55],'09':['c',10],'10':['c',10]};
 function bar(t,k,u,a=1){const n=10,gap=10,w=(W-160-gap*(n-1))/n;x.globalAlpha=a;for(let i=0;i<n;i++){const X=80+i*(w+gap);x.fillStyle='rgba(255,255,255,.28)';x.beginPath();x.roundRect(X,H-34,w,7,4);x.fill();const f=i<k?1:i===k?cl(u):0;if(f>0){x.fillStyle=G[i].c;x.beginPath();x.roundRect(X,H-34,Math.max(7,w*f),7,4);x.fill();}}x.globalAlpha=1;}
 function scrim(a=1){const g=x.createLinearGradient(0,H*.42,0,H);g.addColorStop(0,'rgba(8,6,20,0)');g.addColorStop(.6,`rgba(8,6,20,${.5*a})`);g.addColorStop(1,`rgba(8,6,20,${.82*a})`);x.fillStyle=g;x.fillRect(0,H*.4,W,H*.6);}
 export function draw(t,im){x.setTransform(1,0,0,1,0,0);x.globalAlpha=1;x.filter='none';
