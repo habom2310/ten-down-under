@@ -17,7 +17,7 @@ To get a link you can share, turn on GitHub Pages for the `main` branch. The fro
 | | Game | How it plays | Place | Moment |
 |---|---|---|---|---|
 | <img src="media/shots/01-southerly-buster.jpg" width="220"> | **[Southerly Buster](games/01-southerly-buster/index.html)** | Racing. Thread the buoys, surf the swells and fly the kite through three legs. | Sydney to Hobart, NSW to TAS | The Boxing Day yacht race |
-| <img src="media/shots/02-penguin-parade.jpg" width="220"> | **[Home by Dark](games/02-penguin-parade/index.html)** | Puzzle. One swipe moves every penguin. Ten beaches to solve. | Phillip Island, VIC | The nightly penguin parade |
+| <img src="media/shots/02-penguin-parade.jpg" width="220"> | **[Home by Dark](games/02-penguin-parade/index.html)** | Puzzle. One swipe moves every penguin. Fifteen beaches to solve. | Phillip Island, VIC | The nightly penguin parade |
 | <img src="media/shots/03-swoop-season.jpg" width="220"> | **[Swoop Season](games/03-swoop-season/index.html)** | Action. Deliver coffees by bike and time your umbrella to bounce the magpies. | Canberra, ACT | Spring flowers and magpie season |
 | <img src="media/shots/04-mob-rules-1932.jpg" width="220"> | **[Mob Rules 1932](games/04-mob-rules-1932/index.html)** | Roguelike. You are the emu. Grow a mob, choose upgrades and flatten a toy army. | Campion, WA | The Great Emu War |
 | <img src="media/shots/05-opal-deep.jpg" width="220"> | **[Opal Deep](games/05-opal-deep/index.html)** | Action RPG. Mine, fight, loot and meet the fossil at the bottom. | Coober Pedy, SA | The opal rush |
