@@ -8,7 +8,9 @@ Ten browser games, each set in a real Australian place at a real Australian mome
 
 ## Play
 
-Download the repo (green **Code** button, then **Download ZIP**), unzip it and open `index.html`. There is nothing to install and nothing to load from the internet. Each game is a single HTML file, so you can also send someone just one of them.
+**[Play the games here](https://habom2310.github.io/ten-down-under/)**, on a phone or a computer. Your browser needs WebGL, which current versions of Chrome, Safari, Firefox and Edge have.
+
+To play offline, download the repo (green **Code** button, then **Download ZIP**), unzip it and open `index.html`. There is nothing to install and nothing to load from the internet. Each game is a single HTML file, so you can also send someone just one of them.
 
 ## The games
 
