@@ -10,8 +10,6 @@ Ten browser games, each set in a real Australian place at a real Australian mome
 
 Download the repo (green **Code** button, then **Download ZIP**), unzip it and open `index.html`. There is nothing to install and nothing to load from the internet. Each game is a single HTML file, so you can also send someone just one of them.
 
-To get a link you can share, turn on GitHub Pages for the `main` branch. The front page is already in the right place. On a free GitHub plan, Pages needs the repo to be public.
-
 ## The games
 
 | | Game | How it plays | Place | Moment |
